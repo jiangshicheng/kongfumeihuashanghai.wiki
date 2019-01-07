@@ -14,7 +14,6 @@ Welcome to the kongfumeihuashanghai wiki!
 
 为方便与微信公众号对接，测试环境和生产环境采用腾讯云
 
-前段框架采用bootstrap，
 
 
 
